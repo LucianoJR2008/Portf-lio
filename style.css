@@ -1,0 +1,222 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: #0e0e0e;
+  font-family: Arial, sans-serif;
+}
+
+/* ============================
+   HEADER
+============================ */
+header {
+  background: black;
+  padding: 20px;
+  display: flex;
+  justify-content: center;
+}
+
+.icones {
+  display: flex;
+  gap: 30px;
+}
+
+.icones img {
+  height: 40px;
+  transition: 0.5s;
+}
+.icones img:hover{
+     transform: translateY(-10px);
+     
+}
+
+/* ============================
+   MAIN
+============================ */
+.title {
+  margin-top: 40px;
+  font-size: 40px;
+  color: white;
+  text-align: center;
+}
+
+.apresentacao {
+  background: rgb(48, 48, 48);
+  color: white;
+  text-align: center;
+  width: 70%;
+  margin: 20px auto;
+  font-size: 22px;
+  padding: 20px;
+  border-radius: 10px;
+}
+
+.userImg {
+  display: block;
+  width: 250px;
+  margin: 20px auto;
+  border-radius: 20px;
+    box-shadow: 0 0 25px rgba(90, 90, 90, 0.25);
+}
+
+.userImg:hover{
+    transition: 1s ;
+    box-shadow: 0 0 30px rgba(94, 94, 94, 0.514);
+}
+
+
+.c1 {
+  display: block;
+  margin: 20px auto;
+  padding: 12px;
+  width: 200px;
+  font-size: 22px;
+  background: none;
+  color: white;
+  border-bottom: 5px solid;
+  border-image: linear-gradient(to right, orange, blue, yellow, blue) 1;
+   transition: 0.5s;
+}
+
+/* ============================
+   FERRAMENTAS
+============================ */
+.titleFerramentas {
+  color: white;
+  text-align: center;
+  margin-top: 40px;
+}
+
+.ferramentas {
+  margin: 20px auto;
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.box:hover{
+     transform: translateY(-10px);
+ 
+}
+.c1:hover{
+          transform: translateY(-10px);
+         
+}
+
+.box {
+  list-style: none;
+  width: 200px;
+  height: 200px;
+  padding: 20px;
+  text-align: center;
+  border-radius: 20px;
+  font-size: 20px;
+  color: white;
+  transition: 0.4s;
+}
+
+.html { background: rgb(255,115,0); }
+.css { background: rgb(0,94,201); }
+.js { background: rgb(148,148,0); }
+.react { background: rgb(0,102,255); }
+
+.box img {
+  margin-top: 10px;
+  height: 80px;
+}
+
+/* ============================
+   CARROSSEL
+============================ */
+.MobileProject {
+  height: 900px;
+  margin: auto;
+  
+}
+
+/* ============================
+   FOOTER
+============================ */
+.footer {
+  margin-top: 50px;
+  padding: 40px;
+  background: #111;
+  color: white;
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+}
+
+.footerForm {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.footerForm input,
+.footerForm textarea {
+  padding: 10px;
+  width: 250px;
+  border-radius: 10px;
+  border: none;
+}
+
+.footerForm button {
+  padding: 10px;
+  border-radius: 10px;
+  background: white;
+  border: none;
+ 
+}
+
+/* =======================================
+   📱 RESPONSIVIDADE (TELAS < 500px)
+======================================= */
+
+@media (max-width: 500px) {
+
+  h1.title {
+    font-size: 28px;
+    width: 100%;
+  }
+
+  .apresentacao {
+    width: 90%;
+    font-size: 18px;
+  }
+
+  .userImg {
+    width: 60%;
+  }
+
+  .ferramentas {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .box {
+    width: 90%;
+  }
+
+  .MobileProject {
+    width: 100%;
+
+    height: auto;
+  }
+
+  .footer {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap: 20px;
+  }
+
+  .footerForm input,
+  .footerForm textarea {
+    width: 90vw;
+  }
+}
